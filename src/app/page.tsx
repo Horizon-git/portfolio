@@ -10,7 +10,7 @@ export default function Home() {
         <div className="w-1/2 md:w-full">
           <p className="text-2xl mb-2 lg:text-xl">Hello, I&apos;m</p>
           <h1 className="text-5xl mb-2 lg:text-4xl">Sherashov Oleksandr</h1>
-          <p className="text-3xl lg:text-2xl"><span className="text-[#842D54] font-semibold">Frontend</span> web developer</p>
+          <p className="text-3xl lg:text-2xl"><span className="text-[#842D54] font-semibold">Fullstack</span> developer</p>
           <p className="text-xl mb-2 lg:text-lg mt-20 lg:mt-10">tools i <span className="text-[#842D54]">like</span> most</p>
           <div className="flex flex-wrap gap-4">
             <Image src={"next.svg"} alt={"next"} width={141} height={96} className="transition-all hover:scale-105  hover:cursor-pointer"/>
